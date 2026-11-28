@@ -98,7 +98,7 @@ You can also compare checksums: `sha256sum out/run1.log out/run2.log`.
 | File | Purpose |
 |------|---------|
 | `test_win.txt` | Full winning playthrough starting at F5-R1: rescues passenger and cat, finds all clues, installs fuse, opens cabinet, boards the train (score 520) |
-| *(add more here)* | e.g. a run that ends in defeat, invalid commands/inputs, and a save/load round trip |
+| `test_lost.txt` | a run that ends in defeat,player ran out of time |
 
 ## Rules summary
 

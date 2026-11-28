@@ -1,8 +1,8 @@
 Game Summary Report
 ===================
 Final Score: 0
-Remaining Energy: 100
-Remaining Time: 49
+Remaining Energy: 25
+Remaining Time: 0
 Mission Status: Defeat
 
 Objectives Status:
@@ -21,4 +21,4 @@ Objective 12: Not Completed
 Objective 13: Not Completed
 Objective 14: Not Completed
 Objective 15: Not Completed
-Objective 16: Not Completed
+Objective 16: Completed
