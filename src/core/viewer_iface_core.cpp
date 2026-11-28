@@ -1,6 +1,7 @@
 #include <iostream>
 #include "viewer_iface.h"
 #include "util.h"
+#include "level.h"
 using namespace std;
 
 // Terminal UI and dashboard rendering using primitive parameters
@@ -81,19 +82,10 @@ void renderAsciiBuilding(int playerFloor, int playerRoom)
                             }
                     }
 void renderObjectivesChecklist(const bool objectives[NUM_OBJECTIVES])
-                    {
-
-                        cout<<"Objectives Checklist:"<<endl;
-                        for (int i = 0; i < NUM_OBJECTIVES; i++) 
-                            {
-                                cout<<"Objective "<<(i+1)<<": ";
-                                if (objectives[i]) 
-                                    {
-                                        cout<<"Completed"<<endl;
-                                    } 
-                                else 
-                                    {
-                                        cout<<"Incomplete"<<endl;
-                                    }
-                            }
-                    }
+{
+    cout << "Objectives Checklist:" << endl;
+    for (int i = 0; i < NUM_OBJECTIVES; i++)
+    {
+        cout << (objectives[i] ? "[X] " : "[ ] ") << getObjectiveName(i) << endl;
+    }
+}

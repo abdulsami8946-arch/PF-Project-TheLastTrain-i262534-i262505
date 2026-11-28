@@ -445,3 +445,26 @@ bool validateStartingRoom(int startFloor, int startRoom,
     // A starting room is valid if it has at least one usable connection.
     return hasConnection;
 }
+const char* getObjectiveName(int index)
+{
+    switch(index)
+    {
+        case OBJ_MASTER_KEY:        return "Master Key";
+        case OBJ_CLUE_4:            return "Clue 4";
+        case OBJ_CLUE_2:            return "Clue 2";
+        case OBJ_CLUE_7:            return "Clue 7";
+        case OBJ_CABINET_UNLOCKED:  return "Cabinet Unlocked";
+        case OBJ_TRAIN_KEY:         return "Train Key";
+        case OBJ_FUSE_COLLECTED:    return "Fuse Collected";
+        case OBJ_FUSE_INSTALLED:    return "Fuse Installed";
+        case OBJ_LIFT_PASS:         return "Lift Pass";
+        case OBJ_LIFT2_ACTIVE:      return "Lift 2 Operational";
+        case OBJ_PASSENGER_RESCUED: return "Passenger Rescued";
+        case OBJ_CAT_CARRIER:       return "Cat Carrier";
+        case OBJ_CAT_SECURED:       return "Cat Secured";
+        case OBJ_TRAIN_PREPARED:    return "Train Prepared";
+        case OBJ_MISSION_WON:       return "Mission Victory";
+        case OBJ_MISSION_FAILED:    return "Mission Failed";
+        default:                    return "Unknown Objective";
+    }
+}

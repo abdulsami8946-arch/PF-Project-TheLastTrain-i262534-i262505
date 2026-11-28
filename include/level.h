@@ -20,4 +20,5 @@ bool validateStartingRoom(int startFloor, int startRoom,
 
 const char* getEntityName(char entitySymbol);
 
+const char* getObjectiveName(int index);
 #endif // LEVEL_H

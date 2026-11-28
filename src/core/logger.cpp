@@ -1,6 +1,7 @@
 #include "logger.h"
 #include "util.h"
 #include <fstream>
+#include "level.h"
 using namespace std;
 
 // File persistence for savegame.txt and game_summary.txt using primitive variables
@@ -173,7 +174,7 @@ void writeGameSummaryReport(const char* filename, int score, int remainingEnergy
         file << "\nObjectives Status:" << endl;
         for (int i = 0; i < NUM_OBJECTIVES; i++)
             {
-                file << "Objective " << i + 1 << ": " << (objectives[i] ? "Completed" : "Not Completed") << endl;
+                file << getObjectiveName(i) << ": "<< (objectives[i] ? "Completed" : "Not Completed") << endl;
             }
 
         file.close();

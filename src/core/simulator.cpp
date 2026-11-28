@@ -283,7 +283,7 @@ bool handleMoveCommand(int targetFloor, int targetRoom,
                     {
                         if (connection == CONN_DOOR || connection == CONN_WINDOW || connection == CONN_LOCKED_DOOR)
                             {
-                                if (canTraverse(targetFloor, targetRoom, connection, inventory, inventoryCount, emergencyTripsLeft, lift2Operational))
+                              if (canTraverse(currentFloor, targetFloor, targetRoom, connection, inventory, inventoryCount, emergencyTripsLeft, lift2Operational))
                                     {
                                         validMove = true;
                                         if (connection == CONN_WINDOW)
